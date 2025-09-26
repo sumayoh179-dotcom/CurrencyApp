@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Noto+Sans+Modi&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+margin: 0;
+padding: 0%;
+box-sizing: border-box;
+  font-family: "Inter", sans-serif;;
+}
+body{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: url("bg.png") #030728  no-repeat;
+  
+  
+  
+
+}
+#root{
+  width: 100%;
+}
+  
+.currency-conventer{
+  background:red;
+  padding: 40px 30px 50px;
+  border-radius: 8px;
+  max-width: 410px;
+  background: rgba(2, 7, 40, 0.5);
+  backdrop-filter: blue(30px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+
+}
+            
+.currency-conventer .conventer-title {
+  color: white;
+  font-size: 1.6rem;
+  font-weight: 600;
+  text-align: center;
+
+
+}
+.currency-conventer  .conventer-form{
+  margin-top: 45px;
+}
+.conventer-form .form-group {
+display: flex;
+margin-bottom: 30px;
+flex-direction: column;
+
+}
+.conventer-form .form-group .form-label{
+color: white;
+font-weight: 500;
+display: block;
+margin-bottom: 9px;
+font-size: 1rem;
+}
+.conventer-form .form-group .form-input{
+  outline: none;
+  font-size: 1.1rem;
+  padding: 0 15px;
+  color: white;
+font-weight: 500;
+
+  min-height: 48px;
+  border-radius: 6px;
+  background: rgba(2, 7, 40, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+
+
+}
+.conventer-form .form-group .form-currency-group{
+  flex-direction: column-reverse;
+  align-items: center;
+  justify-content: space-between;
+
+}
+.form-currency-group{
+  display: flex;
+  gap: 80px;
+  color: white;
+}
+button{
+  margin-top: 10px;
+}
+.form-currency-group .Currency-salect{
+  display: flex;
+  align-items: center;
+  min-height: 45px;
+   border-radius: 6px;
+  background: rgba(2, 7, 40, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+
+
+}
+.form-currency-group .Currency-salect img {
+  width: 25px;
+
+}
+.form-currency-group .Currency-salect .Currency-dropdown{
+  outline: none;
+  border: none;
+  background: none;
+  color: rgb(169, 159, 159);
+  font-weight: 500;
+  padding: 0 10px 0 5px;
+
+}
+.form-currency-group .Currency-salect .Currency-dropdown option{
+  column-rule: #0000;
+  font-weight: 500;
+}
+.form-currency-group .swap-icon{
+height: 40px;
+width: 40px;
+cursor: pointer;
+display: flex;
+  align-items: center;
+ margin-top: 25px;
+  justify-content: center;
+ border-radius: 50%;
+background: rgba(2, 7, 40, 0.1);
+border: 1px solid rgba(255, 255, 255, 0.5);
+transition: 0.2s ease;
+}
+.form-currency-group .swap-icon:hover{
+  background: 1px solid rgba(255, 255, 255, 0.3);
+    
+}
+.conventer-form .submit-button {
+  width: 100%;
+  min-height: 52px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s ease;
+
+}
+.conventer-form .submit-button .loading{
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+.conventer-form .submit-button:hover{
+  background: 1px solid rgba(255, 255, 255, 0.8);
+
+
+}
+.conventer-form .exchage-rate-result{
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-align: center;
+  padding: 25px 0;
+  margin-top: 30px;
+  border-radius: 6px;
+  letter-spacing: 0.5px;
+  background:rgba(255, 255, 255, 0.15);
+
+}
+
